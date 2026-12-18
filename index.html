@@ -208,6 +208,24 @@
         }
         .tag.amber { background: rgba(255, 158, 44, 0.14); color: var(--amber); }
         .tag.cyan { background: rgba(6, 182, 212, 0.14); color: var(--cyan); }
+        .app-icon-img {
+            width: 48px;
+            height: 48px;
+            border-radius: 13px;
+            object-fit: cover;
+            border: 1px solid var(--border);
+            background: var(--surface);
+        }
+        .app-cta {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            font-size: 12.5px;
+            font-weight: 800;
+            color: #93B4FF;
+            margin-top: 4px;
+        }
+        .app-card:hover .app-cta { color: #fff; }
         .app-card h3 { font-size: 17px; font-weight: 800; }
         .app-card p { font-size: 13.5px; color: var(--muted); flex: 1; }
 
@@ -365,86 +383,125 @@
                 </div>
 
                 <div class="apps-grid">
-                    <div class="app-card">
+                    <a class="app-card" href="https://play.google.com/store/apps/details?id=com.codecraftbysun.novoscanner" target="_blank" rel="noopener">
                         <div class="app-top">
-                            <div class="app-icon"><i class="bx bx-scan"></i></div>
+                            <img src="assets/img/apps/novoscannerstudio.png" alt="NovoScanner Studio" class="app-icon-img">
                             <span class="tag">PRODUCTIVITY</span>
                         </div>
                         <h3>NovoScanner Studio</h3>
                         <p>Offline Document &amp; PDF Scanner with Book 2-Page Split, PDF to Word (.docx), Passport Photo Maker, OCR, and 4-Digit PIN Vault.</p>
-                    </div>
+                        <span class="app-cta"><i class="bx bxl-play-store"></i> View on Google Play <i class="bx bx-right-arrow-alt"></i></span>
+                    </a>
 
-                    <div class="app-card">
+                    <a class="app-card" href="https://play.google.com/store/apps/details?id=com.codecraftbysun.surveyswap" target="_blank" rel="noopener">
                         <div class="app-top">
-                            <div class="app-icon"><i class="bx bx-transfer-alt"></i></div>
+                            <img src="assets/img/apps/surveyswap.png" alt="SurveySwap" class="app-icon-img">
                             <span class="tag amber">COMMUNITY</span>
                         </div>
                         <h3>SurveySwap</h3>
                         <p>Give-to-Get survey exchange for students and researchers. Collect verified Google Forms &amp; Typeform responses with anti-cheat codes.</p>
-                    </div>
+                        <span class="app-cta"><i class="bx bxl-play-store"></i> View on Google Play <i class="bx bx-right-arrow-alt"></i></span>
+                    </a>
 
-                    <div class="app-card">
+                    <a class="app-card" href="https://play.google.com/store/apps/details?id=com.codecraftbysun.moneymanager" target="_blank" rel="noopener">
                         <div class="app-top">
-                            <div class="app-icon"><i class="bx bx-check-shield"></i></div>
-                            <span class="tag amber">DEVELOPERS</span>
-                        </div>
-                        <h3>Testiv: 12 Testers 14 Days</h3>
-                        <p>Google Play Closed Testing squads and community QA platform helping indie developers meet the 12-tester production milestone.</p>
-                    </div>
-
-                    <div class="app-card">
-                        <div class="app-top">
-                            <div class="app-icon"><i class="bx bx-wifi"></i></div>
-                            <span class="tag cyan">UTILITY</span>
-                        </div>
-                        <h3>Raylo: Universal Remote</h3>
-                        <p>Tri-mode smart remote control for TVs, ACs, and Fans powered by Android IR Blaster, local Wi-Fi discovery, and Bluetooth HID.</p>
-                    </div>
-
-                    <div class="app-card">
-                        <div class="app-top">
-                            <div class="app-icon"><i class="bx bx-wallet"></i></div>
+                            <img src="assets/img/apps/moneymanager.png" alt="Money Manager" class="app-icon-img">
                             <span class="tag">FINANCE</span>
                         </div>
                         <h3>Money Manager</h3>
                         <p>Private, offline personal finance and expense tracking studio with category budgets, analytics, and instant reports.</p>
-                    </div>
+                        <span class="app-cta"><i class="bx bxl-play-store"></i> View on Google Play <i class="bx bx-right-arrow-alt"></i></span>
+                    </a>
 
-                    <div class="app-card">
+                    <a class="app-card" href="https://play.google.com/store/apps/details?id=com.codecraftbysun.DbViewerPro" target="_blank" rel="noopener">
                         <div class="app-top">
-                            <div class="app-icon"><i class="bx bx-data"></i></div>
+                            <img src="assets/img/apps/dbviewerpro.png" alt="DB Viewer Pro" class="app-icon-img">
                             <span class="tag cyan">DEV TOOLS</span>
                         </div>
                         <h3>DB Viewer Pro</h3>
                         <p>100% offline SQLite database workbench with SQL query runner, schema visualizer, CSV/JSON export, and AES-256 encryption.</p>
-                    </div>
+                        <span class="app-cta"><i class="bx bxl-play-store"></i> View on Google Play <i class="bx bx-right-arrow-alt"></i></span>
+                    </a>
 
-                    <div class="app-card">
+                    <a class="app-card" href="https://play.google.com/store/apps/details?id=com.codecraftbysun.novoqrorbit" target="_blank" rel="noopener">
                         <div class="app-top">
-                            <div class="app-icon"><i class="bx bx-qr-scan"></i></div>
+                            <img src="assets/img/apps/novoqrorbit.png" alt="NovoQR Orbit" class="app-icon-img">
                             <span class="tag">UTILITY</span>
                         </div>
                         <h3>NovoQR Orbit</h3>
                         <p>Ultra-fast QR &amp; Barcode scanner and custom branded QR generator working completely offline with zero clutter.</p>
-                    </div>
+                        <span class="app-cta"><i class="bx bxl-play-store"></i> View on Google Play <i class="bx bx-right-arrow-alt"></i></span>
+                    </a>
 
-                    <div class="app-card">
+                    <a class="app-card" href="https://play.google.com/store/apps/details?id=com.codecraftbysun.LogAnalyzerPro" target="_blank" rel="noopener">
                         <div class="app-top">
-                            <div class="app-icon"><i class="bx bx-terminal"></i></div>
+                            <img src="assets/img/apps/loganalyzerpro.png" alt="Log Analyzer Pro" class="app-icon-img">
                             <span class="tag cyan">DEV TOOLS</span>
                         </div>
-                        <h3>Log Analyzer &amp; API Tester</h3>
-                        <p>Developer suite including Log Analyzer Pro, API Tester Studio, and FormatCraft for inspecting logs, REST endpoints, and JSON/XML.</p>
-                    </div>
+                        <h3>Log Analyzer Pro</h3>
+                        <p>High-speed on-device log file inspector with regex filtering, error highlighting, and instant crash triage for engineers.</p>
+                        <span class="app-cta"><i class="bx bxl-play-store"></i> View on Google Play <i class="bx bx-right-arrow-alt"></i></span>
+                    </a>
 
-                    <div class="app-card">
+                    <a class="app-card" href="https://play.google.com/store/apps/details?id=com.codecraftbysun.APITesterStudio" target="_blank" rel="noopener">
                         <div class="app-top">
-                            <div class="app-icon"><i class="bx bx-store"></i></div>
+                            <img src="assets/img/apps/apitesterstudio.png" alt="API Tester Studio" class="app-icon-img">
+                            <span class="tag cyan">DEV TOOLS</span>
+                        </div>
+                        <h3>API Tester Studio</h3>
+                        <p>Mobile REST &amp; HTTP client to test APIs, inspect JSON responses, manage headers, and save request collections offline.</p>
+                        <span class="app-cta"><i class="bx bxl-play-store"></i> View on Google Play <i class="bx bx-right-arrow-alt"></i></span>
+                    </a>
+
+                    <a class="app-card" href="https://play.google.com/store/apps/details?id=com.codecraftbysun.formatcraft" target="_blank" rel="noopener">
+                        <div class="app-top">
+                            <img src="assets/img/apps/formatcraft.png" alt="FormatCraft" class="app-icon-img">
+                            <span class="tag cyan">DEV TOOLS</span>
+                        </div>
+                        <h3>FormatCraft</h3>
+                        <p>All-in-one developer formatter and converter for JSON, XML, YAML, Base64, JWT, and code snippets completely offline.</p>
+                        <span class="app-cta"><i class="bx bxl-play-store"></i> View on Google Play <i class="bx bx-right-arrow-alt"></i></span>
+                    </a>
+
+                    <a class="app-card" href="https://play.google.com/store/apps/details?id=com.codecraftbysun.suntijara" target="_blank" rel="noopener">
+                        <div class="app-top">
+                            <img src="assets/img/apps/suntijara.png" alt="SunTijara" class="app-icon-img">
                             <span class="tag">BUSINESS</span>
                         </div>
-                        <h3>SunTijara &amp; SubRecon</h3>
-                        <p>Smart business ledger, inventory management, and recurring subscription tracking tools built for modern entrepreneurs.</p>
-                    </div>
+                        <h3>SunTijara</h3>
+                        <p>Smart business ledger, customer khata, inventory tracking, and sales companion built for shopkeepers and entrepreneurs.</p>
+                        <span class="app-cta"><i class="bx bxl-play-store"></i> View on Google Play <i class="bx bx-right-arrow-alt"></i></span>
+                    </a>
+
+                    <a class="app-card" href="https://play.google.com/store/apps/details?id=com.codecraftbysun.SubdomainFinder" target="_blank" rel="noopener">
+                        <div class="app-top">
+                            <img src="assets/img/apps/subrecon.png" alt="SubRecon" class="app-icon-img">
+                            <span class="tag cyan">SECURITY</span>
+                        </div>
+                        <h3>SubRecon</h3>
+                        <p>Lightweight subdomain discovery and DNS reconnaissance utility for security researchers and web administrators.</p>
+                        <span class="app-cta"><i class="bx bxl-play-store"></i> View on Google Play <i class="bx bx-right-arrow-alt"></i></span>
+                    </a>
+
+                    <a class="app-card" href="https://play.google.com/store/apps/details?id=com.codecraftbysun.raylo" target="_blank" rel="noopener">
+                        <div class="app-top">
+                            <img src="assets/img/apps/raylo.png" alt="Raylo Universal Remote" class="app-icon-img">
+                            <span class="tag amber">COMING SOON</span>
+                        </div>
+                        <h3>Raylo: Universal Remote</h3>
+                        <p>Tri-mode smart remote control for TVs, ACs, and Fans powered by Android IR Blaster, local Wi-Fi discovery, and Bluetooth HID.</p>
+                        <span class="app-cta"><i class="bx bxl-play-store"></i> View on Google Play <i class="bx bx-right-arrow-alt"></i></span>
+                    </a>
+
+                    <a class="app-card" href="https://play.google.com/store/apps/details?id=com.codecraftbysun.testiv" target="_blank" rel="noopener">
+                        <div class="app-top">
+                            <img src="assets/img/apps/testiv.png" alt="Testiv 12 Testers" class="app-icon-img">
+                            <span class="tag amber">COMING SOON</span>
+                        </div>
+                        <h3>Testiv: 12 Testers 14 Days</h3>
+                        <p>Google Play Closed Testing squads and community QA platform helping indie developers meet the 12-tester production milestone.</p>
+                        <span class="app-cta"><i class="bx bxl-play-store"></i> View on Google Play <i class="bx bx-right-arrow-alt"></i></span>
+                    </a>
                 </div>
             </div>
         </section>
