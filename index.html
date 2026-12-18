@@ -6,6 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="CodeCraft by Sun — Mobile Apps, Custom Software & Web Development Studio by Muhammad Sunny. Available for freelance & custom projects.">
     <title>CodeCraft by Sun — Mobile Apps, Software &amp; Web Studio</title>
+    <link rel="icon" type="image/png" href="assets/img/codecraft-logo.png">
     <link href="https://cdn.jsdelivr.net/npm/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
     <style>
         :root {
@@ -58,15 +59,12 @@
             font-size: 18px;
             letter-spacing: -0.3px;
         }
-        .brand-badge {
-            width: 34px;
-            height: 34px;
-            border-radius: 10px;
-            background: linear-gradient(135deg, var(--primary), var(--emerald));
-            display: grid;
-            place-items: center;
-            color: #fff;
-            font-size: 18px;
+        .brand-logo-img {
+            width: 36px;
+            height: 36px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 1.5px solid rgba(59, 91, 255, 0.55);
         }
         .nav-links {
             display: flex;
@@ -290,7 +288,7 @@
     <header>
         <div class="container nav">
             <a href="#home" class="brand">
-                <span class="brand-badge"><i class="bx bx-code-alt"></i></span>
+                <img src="assets/img/codecraft-logo.png" alt="CodeCraft by Sun" class="brand-logo-img">
                 <span>CodeCraft by Sun</span>
             </a>
             <nav class="nav-links">
