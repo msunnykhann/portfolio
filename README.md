@@ -1,12 +1,11 @@
-# Portfolio Responsive Complete
-## [Linkedin Portfolio](https://www.linkedin.com/in/msunnykhann)
-### Portfolio Responsive Complete
+# CodeCraft by Sun — Official Studio Website & Privacy Policy
 
-- Responsive Personal Portfolio Website HTML CSS & JavaScript.
-- Contains animations when scrolling.
-- Smooth scrolling in each section.
-- Developed first with the Mobile First methodology, then for desktop.
-- Compatible with all mobile devices and with a beautiful and pleasant user interface.
+Official web portal and Google Play Privacy Policy for **CodeCraft by Sun**, an independent mobile app and software studio.
 
-![preview img](/preview.png)
+## Pages
+- `index.html` — Studio homepage showcasing all 12+ Google Play Store applications with direct store links, real app icons, and SEO/Open Graph metadata.
+- `privacy.html` — Comprehensive Privacy Policy, Google Play Data Safety breakdown, third-party SDK disclosures (Google AdMob & Firebase), UGC anti-fraud notice, GDPR/UK GDPR/CCPA/COPPA rights, and permanent account & data deletion instructions.
 
+## Links
+- **Google Play Developer Store:** https://play.google.com/store/apps/dev?id=8786313710832899341
+- **Support & Privacy Email:** codecraftbysun@gmail.com
